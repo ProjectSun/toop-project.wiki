@@ -1,3 +1,5 @@
+![image](https://cloud.githubusercontent.com/assets/10452825/13027358/5b9089ac-d265-11e5-840a-eaacafb18896.png)
+
 На данный момент админами являются:
 * Валентин https://github.com/Swipes13
 * Алексей https://github.com/Ommand
