@@ -141,14 +141,61 @@ k-я итерация метода
 После итерационного процесса
 
 ![](https://upload.wikimedia.org/math/8/7/5/87564cc0bbc10376d393d73d825589f0.png)
-###Критерий остановки итерационного процесса
+### Критерий остановки итерационного процесса
 * по числу итераций
 * по невязке
 * по отличию приближений
-###Особенности
+
+### Особенности
 * дополнительно следует ограничивать сверху число итераций
 * BiCG является неустойчивым
-__________________________________________________________________________________________________________________
+
+Основной материал взят с источника https://ru.wikipedia.org/wiki/Метод_бисопряжённых_градиентов
+___________
+##Стабилизированный метод бисопряжённых градиентов
+Стабилизированный метод бисопряжённых градиентов (англ. Biconjugate gradient stabilized method, BiCGStab) — итерационный метод решения СЛАУ крыловского типа. Сходится быстрее, чем обычный метод бисопряженных градиентов.
+###Алгоритм
+Подготовка перед итерационным процессом
+
+1.Выберем начальное приближение ![](https://upload.wikimedia.org/math/5/9/b/59b95a7f867ce9d4e0f0b5f86f1260ff.png)
+
+2.![](https://upload.wikimedia.org/math/2/0/a/20a43eebc094b12008d5ddbc55e642ee.png)
+
+3.![](https://upload.wikimedia.org/math/9/0/c/90ce47484957af53a84a9316637a06bc.png)
+
+4.![](https://upload.wikimedia.org/math/e/1/8/e1856148e45ac550a347922e0cd293e7.png)
+
+5.![](https://upload.wikimedia.org/math/6/b/0/6b0f39bc8ee0596167341f2a5c1849cf.png)
+
+k-я итерация метода
+
+1.![](https://upload.wikimedia.org/math/0/0/7/0071af1b6100aa80efd1180dca589ba6.png)
+
+2.![](https://upload.wikimedia.org/math/7/a/e/7aeb982ede8dd4bec121836a2127d8d6.png)
+
+3.![](https://upload.wikimedia.org/math/b/b/0/bb071b9f4355d2e48e2be64962f933ab.png)
+
+4.![](https://upload.wikimedia.org/math/8/7/d/87dfdd90ce4f4d23a34c3568c1ae8da6.png)
+
+5.![](https://upload.wikimedia.org/math/f/e/5/fe577645a06c645a83a6a8205d0d59ac.png)
+
+6.![](https://upload.wikimedia.org/math/4/3/5/4355926b5dfb1c334857510b66fe032e.png)
+
+7.![](https://upload.wikimedia.org/math/3/0/2/302755e1241413855e0d04105589d299.png)
+
+8.![](https://upload.wikimedia.org/math/3/0/2/302755e1241413855e0d04105589d299.png)
+
+9.![](https://upload.wikimedia.org/math/2/4/5/245f4c51bd3ba62ced965deb6688a030.png)
+
+10.![](https://upload.wikimedia.org/math/0/9/a/09aed422f55cb11eafe171450cbbf05a.png)
+
+###Критерий остановки итерационного процесса
+* ![](https://upload.wikimedia.org/math/9/2/6/9265e1a857302b3a11c383411a4a53e4.png)
+* ![](https://upload.wikimedia.org/math/8/4/f/84f882173de86000948cd0bc093120f9.png)
+* ![](https://upload.wikimedia.org/math/e/d/a/edaca7654c33ef14e9e3d76b4998bfd4.png)< ![](https://upload.wikimedia.org/math/f/0/3/f03a40d55b36b2e189d6f754eaf94598.png)
+
+___________
+
 ## Метод Якоби
 Метод Якоби — разновидность метода простой итерации для решения системы линейных алгебраических уравнений.
 ###  Постановка задачи
