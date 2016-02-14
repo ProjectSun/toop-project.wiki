@@ -71,6 +71,84 @@ k-я итерация метод
 
 
 Основной материал взят с источника https://ru.wikipedia.org/wiki/Метод_сопряжённых_градиентов_(для_решения_СЛАУ)
+__________________________________________________________________________________________________________________________
+## Метод бисопряжённых градиентов
+Метод бисопряжённых градиентов (англ. Biconjugate gradient method, BiCG) — итерационный численный метод решения СЛАУ крыловского типа. Является обобщением метода сопряжённых градиентов.
+###Постановка задачи
+Пусть дана система линейных алгебраических уравнений вида: ![](https://upload.wikimedia.org/math/8/1/e/81e6d45a28385d9454465ee4551bd9c7.png). В отличие от МСГ на матрицу не накладывается условие самосопряжённости, то есть возможно, что  ![](https://upload.wikimedia.org/math/9/8/6/9861aad4849d7dd496f95e7aea418422.png) . Для действительной матрицы это означает, что матрица может быть несимметричной.
+###Алгоритм для действительных матриц
+Подготовка перед итерационным процессом
+
+1.Выберем начальное приближение ![](https://upload.wikimedia.org/math/5/9/b/59b95a7f867ce9d4e0f0b5f86f1260ff.png)
+
+2.![](https://upload.wikimedia.org/math/2/0/a/20a43eebc094b12008d5ddbc55e642ee.png)
+
+3.![](https://upload.wikimedia.org/math/a/3/9/a3989c0929b7ae6095fb17dbcb58f26c.png)
+
+4.![](https://upload.wikimedia.org/math/2/c/6/2c65a85fb3c40c978255d7f7d7fca207.png)
+
+5.![](https://upload.wikimedia.org/math/3/b/3/3b3d5877ba812e2e1f5718bb9fc82876.png)
+
+k-я итерация метода
+
+1.![](https://upload.wikimedia.org/math/7/d/2/7d25c1ac38affdd39093015e82cb3586.png)
+
+2.![](https://upload.wikimedia.org/math/7/d/6/7d6986d6894a9a6e9e97e8dcbfd90df5.png)
+
+3.![](https://upload.wikimedia.org/math/b/f/c/bfca77fb8906fc6b7ceb3269b96d69bc.png)
+
+4.![](https://upload.wikimedia.org/math/d/9/0/d905fd50ed26ee37fc68fc0e965b866d.png)
+
+5.![](https://upload.wikimedia.org/math/8/6/6/866725c302fdd73a402ebecfd757d66b.png)
+
+6.![](https://upload.wikimedia.org/math/b/8/5/b85d50206594df36987d5ae8d7bf78ff.png)
+
+7.![](https://upload.wikimedia.org/math/0/8/5/08564e3216129c0af10088854f97e3d2.png)
+
+###Алгоритм для предобусловленной системы
+Пусть дана предобусловленная система ![](https://upload.wikimedia.org/math/4/f/1/4f14c108dcbc8c6d703a97a0c3c3c973.png)
+
+Подготовка перед итерационным процессом
+
+1.Выберем начальное приближение ![](https://upload.wikimedia.org/math/5/9/b/59b95a7f867ce9d4e0f0b5f86f1260ff.png)
+
+2.![](https://upload.wikimedia.org/math/b/1/9/b190862f97e5c99479e7e09c0a2a5eea.png)
+
+3.![](https://upload.wikimedia.org/math/5/9/b/59bcd686edfc6d3b6a9ba4dfee917d98.png)
+
+4.![](https://upload.wikimedia.org/math/a/3/9/a3989c0929b7ae6095fb17dbcb58f26c.png)
+
+5.![](https://upload.wikimedia.org/math/2/c/6/2c65a85fb3c40c978255d7f7d7fca207.png)
+
+6.![](https://upload.wikimedia.org/math/3/b/3/3b3d5877ba812e2e1f5718bb9fc82876.png)
+
+k-я итерация метода
+
+1.![](https://upload.wikimedia.org/math/a/4/e/a4ecdfd1b95b43b2cbcd5ca10a289ea9.png)
+
+2.![](https://upload.wikimedia.org/math/b/a/2/ba2233c6312d184cb96ed65ca50e417e.png)
+
+3.![](https://upload.wikimedia.org/math/5/4/6/5465a5bc5c7d0b812e41d0e106abd518.png)
+
+4.![](https://upload.wikimedia.org/math/2/8/9/289ed0065d594c3a5d2d8325dbd8631b.png)
+
+5.![](https://upload.wikimedia.org/math/8/6/6/866725c302fdd73a402ebecfd757d66b.png)
+
+6.![](https://upload.wikimedia.org/math/b/8/5/b85d50206594df36987d5ae8d7bf78ff.png)
+
+7.![](https://upload.wikimedia.org/math/0/8/5/08564e3216129c0af10088854f97e3d2.png)
+
+После итерационного процесса
+
+![](https://upload.wikimedia.org/math/8/7/5/87564cc0bbc10376d393d73d825589f0.png)
+###Критерий остановки итерационного процесса
+* по числу итераций
+* по невязке
+* по отличию приближений
+###Особенности
+* дополнительно следует ограничивать сверху число итераций
+* BiCG является неустойчивым
+__________________________________________________________________________________________________________________
 ## Метод Якоби
 Метод Якоби — разновидность метода простой итерации для решения системы линейных алгебраических уравнений.
 ###  Постановка задачи
