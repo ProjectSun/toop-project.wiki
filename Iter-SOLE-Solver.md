@@ -9,11 +9,11 @@
 ###Алгоритм
 Подготовка перед итерационным процессом
 
-Выберем начальное приближение ![](https://upload.wikimedia.org/math/5/9/b/59b95a7f867ce9d4e0f0b5f86f1260ff.png)
+1.Выберем начальное приближение ![](https://upload.wikimedia.org/math/5/9/b/59b95a7f867ce9d4e0f0b5f86f1260ff.png)
 
-![](https://upload.wikimedia.org/math/2/0/a/20a43eebc094b12008d5ddbc55e642ee.png)
+2.![](https://upload.wikimedia.org/math/2/0/a/20a43eebc094b12008d5ddbc55e642ee.png)
 
-![](https://upload.wikimedia.org/math/2/c/6/2c65a85fb3c40c978255d7f7d7fca207.png)
+3.![](https://upload.wikimedia.org/math/2/c/6/2c65a85fb3c40c978255d7f7d7fca207.png)
 
 k-я итерация метода[1]
 
@@ -29,6 +29,40 @@ k-я итерация метода[1]
 
 ###Критерий остановки
 Поскольку минимизируемый функционал квадратичный, то процесс должен дать ответ на n-й итерации, однако при реализации метода на компьютере существует погрешность представления вещественных чисел, в результате чего может потребоваться и больше итераций. Так же оценивать точность можно по относительной невязке ![](https://upload.wikimedia.org/math/e/e/5/ee5029cdf4f1a1a200d1f996db73b371.png), и прекращать итерационный процесс когда невязка станет меньше заданного числа.
+
+###Алгоритм для предобусловленной системы
+Пусть предобусловленная система имеет вид:  ![](https://upload.wikimedia.org/math/6/e/3/6e30884525f490fa8f72a4e40213f2ca.png ), тогда алгоритм метода для такой системы можно записать следующим образом:
+
+Подготовка перед итерационным процессом
+
+1. Выберем начальное приближение ![](https://upload.wikimedia.org/math/5/9/b/59b95a7f867ce9d4e0f0b5f86f1260ff.png)
+
+2. ![](https://upload.wikimedia.org/math/2/b/e/2bea3f3ce71301386f293d02304f5ff0.png)
+
+3.![](https://upload.wikimedia.org/math/2/c/6/2c65a85fb3c40c978255d7f7d7fca207.png)
+
+4.![](https://upload.wikimedia.org/math/f/8/5/f850898bc7b1b406f3b6271ea03b82fd.png)
+
+k-я итерация метод
+
+1.![](https://upload.wikimedia.org/math/1/4/1/1411c4ccf6f76d4d3e16d237f73386ba.png)
+
+2.![](https://upload.wikimedia.org/math/b/a/2/ba2233c6312d184cb96ed65ca50e417e.png)
+
+3.![](https://upload.wikimedia.org/math/c/b/8/cb898a98cae861cbd3585b890b06aafe.png)
+
+4.![](https://upload.wikimedia.org/math/4/c/a/4ca2def8efc47f3bafd160934b4aebd3.png)
+
+5.![](https://upload.wikimedia.org/math/b/8/5/b85d50206594df36987d5ae8d7bf78ff.png)
+
+После итерационного процесса
+
+![](https://upload.wikimedia.org/math/0/3/e/03e95af0b81a9e6d2615510fe95e84dc.png)
+
+###Критерий останова
+* те же
+* ![](https://upload.wikimedia.org/math/2/3/8/2387bcaf22e009d82269c2355efa4331.png)
+* ![](https://upload.wikimedia.org/math/f/5/0/f50fdf8ddf2ef637e030e1bf2697706b.png)
 
 ## Метод Якоби
 Метод Якоби — разновидность метода простой итерации для решения системы линейных алгебраических уравнений.
