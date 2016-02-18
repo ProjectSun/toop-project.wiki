@@ -59,4 +59,4 @@ ja = {0, 2, 1}
 
 А хранится будет вот так:
 
-в разработке
+![image](https://cloud.githubusercontent.com/assets/11146612/13139660/d238880c-d657-11e5-92d9-4aeede15ceb8.png)
